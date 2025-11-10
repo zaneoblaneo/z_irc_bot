@@ -1,0 +1,9 @@
+[package]
+name = "z_irc_bot"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+futures-util = "0.3.31"
+irc = "*"
+tokio = { version = "*", features = [ "macros", "rt", "rt-multi-thread" ] }
